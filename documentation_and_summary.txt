@@ -1,0 +1,30 @@
+#documentation of the project and summary
+
+ i have built an end-to-end exploratory analysis on a customer shopping/sales dataset using pandas, including some feature engineering and basic business insights from the data.  
+ 
+Data loading and overview
+1) Imported pandas and loaded the dataset customer_shopping_behavior.csv into a DataFrame df.?
+
+2) Displayed the first few rows with df.head() to inspect columns like Age, Gender, Item Purchased, Category, Purchase Amount, Location, Review Rating, Payment Method, and Frequency of Purchases.?
+
+3) Used summary/diagnostic methods (df.info(), df.describe(), and similar) to understand column types, missing values (e.g., in Review Rating), and basic statistics for numeric columns such as Age, Purchase Amount, and Previous Purchases.?
+
+Exploratory analysis of variables
+Examined distributions of key fields like Age, Purchase Amount (USD), Review Rating, and Previous Purchases to see typical ranges (for example, Purchase Amount roughly 20–100 and Age roughly 18–70).?
+
+Looked at categorical columns such as Gender, Category, Location, Size, Color, Season, Subscription Status, Shipping Type, Discount Applied, Promo Code Used, Payment Method, and Frequency of Purchases, checking their unique values and most frequent categories.?
+
+Descriptive statistics and data quality
+Generated descriptive statistics for both numeric and categorical columns, including count, mean, standard deviation, min, max, and quartiles for numeric variables, and count, unique, top, and frequency for categorical variables.?
+
+Checked how many missing values each column has and confirmed that most fields have 0 missing values, except Review Rating with some nulls.?
+
+Feature engineering (new columns)
+Created an age grouping feature by mapping Age into labels such as "young", "aged", and "senior", and stored this in a new column (for example age_group).?
+
+Started transforming purchase frequency text (Weekly, Monthly, Quarterly, Annually, etc.) into a numerical form purchase_frequency_days (e.g., mapping Annually to 365 days and Monthly to 30 days, with NaN where the mapping is not defined), which is useful for later analysis or modeling.?
+
+Business-oriented insights preparation
+Prepared the data to answer business questions like which categories sell most, which locations buy most, which payment methods are most popular (e.g., PayPal, Credit Card, Cash, etc.), and how frequency of purchases and discounts/promo codes might relate to spending.?
+
+Ensured that discount and promo-code fields (discount_applied, promo_code_used) are ready for analysis, showing that most rows in a sample segment have “Yes” for both, indicating heavy use of promotions
